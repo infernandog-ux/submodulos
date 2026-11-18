@@ -1,0 +1,47 @@
+
+CREATE DATABASE Produccion_Agropecuaria;
+
+USE Produccion_Agropecuaria;
+
+CREATE TABLE Produccion (
+    id INT PRIMARY KEY,
+    producto VARCHAR(50),
+    tipo VARCHAR(20),
+    comunidad VARCHAR(50),
+    cantidad INT
+);
+
+INSERT INTO Produccion
+VALUES
+(1, 'Maíz', 'Agrícola', 'El Lucero', 100),
+(2, 'Trigo', 'Agrícola', 'Tlahualilo', 200),
+(3, 'Algodón', 'Agrícola', 'El Lucero', 150),
+(4, 'Sorgo', 'Agrícola', 'Huitrón', 300),
+(5, 'Alfalfa', 'Agrícola', 'Tlahualilo', 250),
+(6, 'Leche', 'Pecuario', 'El Lucero', 400),
+(7, 'Carne bovina', 'Pecuario', 'Huitrón', 350),
+(8, 'Carne caprina', 'Pecuario', 'Tlahualilo', 100),
+(9, 'Huevo', 'Pecuario', 'El Lucero', 200),
+(10, 'Carne porcina', 'Pecuario', 'Huitrón', 450);
+
+SELECT * FROM Produccion;
+
+-- CONTAR REGISTROS
+SELECT COUNT(*) AS Total_Registros
+FROM Produccion;
+
+-- SUMAR CANTIDADES
+SELECT SUM(cantidad) AS Produccion_Total
+FROM Produccion;
+
+-- CALCULAR PROMEDIO
+SELECT AVG(cantidad) AS Produccion_Promedio
+FROM Produccion;
+
+-- OBTENER VALOR MAYOR
+SELECT MAX(cantidad) AS Mayor_Produccion
+FROM Produccion;
+
+-- OBTENER VALOR MENOR
+SELECT MIN(cantidad) AS Menor_Produccion
+FROM Produccion;
