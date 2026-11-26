@@ -1,0 +1,24 @@
+SELECT *
+FROM Estudiantes
+INNER JOIN Encuestas
+    ON Estudiantes.id_estudiante = Encuestas.id_estudiante
+INNER JOIN Accidentes
+    ON Estudiantes.id_estudiante = Accidentes.id_estudiante;
+
+	SELECT Estudiantes.edad, Accidentes.tipo_accidente
+FROM Estudiantes
+INNER JOIN Accidentes
+ON Estudiantes.id_estudiante = Accidentes.id_estudiante;
+
+SELECT Estudiantes.edad, Accidentes.tipo_accidente
+FROM Estudiantes
+LEFT JOIN Accidentes
+ON Estudiantes.id_estudiante = Accidentes.id_estudiante;	
+
+SELECT Estudiantes.edad, Accidentes.tipo_accidente
+FROM Estudiantes
+RIGHT JOIN Accidentes
+ON Estudiantes.id_estudiante = Accidentes.id_estudiante;
+
+SELECT edad AS Edad_Alumno, comunidad AS Lugar_Origen
+FROM Estudiantes;
